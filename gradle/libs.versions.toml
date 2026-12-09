@@ -31,7 +31,7 @@ docker-java = "3.7.1"
 
 # Database
 exposed = "1.6.1"
-sqlite = "3.54.1.0"
+sqlite = "3.55.0.0"
 mariadb = "4.0.0"
 postgresql = "42.7.15"
 flyway = "13.13.0"
