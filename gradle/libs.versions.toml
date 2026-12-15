@@ -30,7 +30,7 @@ okio = "3.18.2"
 docker-java = "3.7.1"
 
 # Database
-exposed = "1.6.1"
+exposed = "1.6.2"
 sqlite = "3.55.0.0"
 mariadb = "4.0.0"
 postgresql = "42.7.15"
