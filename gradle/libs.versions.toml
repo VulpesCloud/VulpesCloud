@@ -34,7 +34,7 @@ exposed = "1.6.2"
 sqlite = "3.55.0.0"
 mariadb = "4.0.0"
 postgresql = "42.7.15"
-flyway = "13.14.0"
+flyway = "13.15.0"
 hikaricp = "7.1.0"
 rethis = "0.5.0"
 
